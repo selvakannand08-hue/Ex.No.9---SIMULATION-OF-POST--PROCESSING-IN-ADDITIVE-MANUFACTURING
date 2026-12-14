@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 03|12|2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -44,11 +44,14 @@
 ## Heat Treatment of 3D printed part
 ![123_1](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/22c2fbe1-2159-46bf-b6aa-d7704484aa8a)
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
+<img width="1877" height="711" alt="Screenshot 2026-12-14 194600" src="https://github.com/user-attachments/assets/d4714566-4000-4bb7-8126-f19b1869049c" />
 
 ## Output:
+<img width="1877" height="717" alt="Screenshot 2026-12-14 194406" src="https://github.com/user-attachments/assets/e74924ea-12c5-4d2b-9fea-31831f87a15c" />
+<img width="1878" height="716" alt="Screenshot 2026-12-14 194502" src="https://github.com/user-attachments/assets/3e10ae89-a46c-4392-b417-d003dc256382" />
 
-### Name:
-### Register Number:
+### Name: SELVA KANNAN D
+### Register Number: 26018828
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
